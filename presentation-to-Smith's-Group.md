@@ -13,9 +13,8 @@ _it's in **wandake** where I learnt what start up culture is and what it takes t
 * how Path planning works ?
 * how the state Machine works ?
 
-user engagement and **Game Design**
-
-![]((https://www.dropbox.com/s/exvxef8ynpg36rk/Screen%20Shot%202018-05-15%20at%202.58.45%20PM.png))
+**### user engagement and **Game Design****
+![](https://www.dropbox.com/s/exvxef8ynpg36rk/Screen%20Shot%202018-05-15%20at%202.58.45%20PM.png)
 
 ### The Main (heart) loop of Game
 
