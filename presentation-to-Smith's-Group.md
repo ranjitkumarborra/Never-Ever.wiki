@@ -40,6 +40,18 @@ while(1)
 5. network engine 
 
 * How threads are used in Game engine ? [Minimal use of threads]
-
+  usually the less number of threads the more maintainable is the code 
+  3 threads are used in game engine
+1. simulation
+2. networking
+3. rendering (sound) ..
  
+* storage of data 
+1. data is stored in different forms, for (small) characters it is stored in the form of sprite sheet, 
+   a ffx file will take care of maintaining the meta data
+2. Data related to game mechanics are stored in CSV files
+3. images of buildings are stored separately (individually) as simple png files
+
+# Sprite sheet
+![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/sprite_sheet.png)
 
