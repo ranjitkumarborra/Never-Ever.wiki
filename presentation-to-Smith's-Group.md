@@ -12,3 +12,12 @@ _it's in **wandake** where I learnt what start up culture is and what it takes t
 * how Path planning works ?
 * how the state Machine works ?
 
+### The Main (heart) loop of Game
+`cpp
+//Basic game loop
+while(1)
+{
+    ProcessInput();
+    DoLogic();
+    Render();
+}`
