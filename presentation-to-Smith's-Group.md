@@ -15,10 +15,10 @@ _it's in **wandake** where I learnt what start up culture is and what it takes t
 
 ### The Main (heart) loop of Game
 
-'//Basic game loop'
+//Basic game loop
 while(1)
 {
     ProcessInput();
     DoLogic();
     Render();
-}`
+}
