@@ -2,8 +2,8 @@
 _the basic software of a computer game or video game._
 
 ### **Why I picked this topic ?**
-**truly game development is fun**
-**it's in **wandake **where I learnt what start up culture is and what it takes to be an awesome team**
+_truly game development is fun_
+_it's in **wandake** where I learnt what start up culture is and what it takes to be an awesome team_
 
 ### How is this Presentation organised ?
 * The Main (heart) loop of Game
