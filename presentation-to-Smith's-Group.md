@@ -66,5 +66,9 @@ A* grid-based pathfinding works well for games in which the characters can move 
 A typical 2D should do the magic 
 ![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/grid.png)
 
-Path finding time complexity comparison .. 
+**Path finding time complexity comparison .. **
+
 ![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/path_finding_time_complexity.png)
+
+Let's have a look at the code ...
+
