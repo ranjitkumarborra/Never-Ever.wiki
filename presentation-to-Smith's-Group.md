@@ -55,3 +55,9 @@ while(1)
 # Sprite sheet
 ![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/sprite_sheet.png)
 
+# Building
+![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/building.png)
+
+# game data [plays a prominent role]
+[data](https://github.com/ranjitkumarborra/Never-Ever/blob/master/data.csv)
+
