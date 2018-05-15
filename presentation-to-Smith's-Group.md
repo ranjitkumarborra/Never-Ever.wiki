@@ -61,3 +61,10 @@ while(1)
 # game data [plays a prominent role]
 [data](https://github.com/ranjitkumarborra/Never-Ever/blob/master/data.csv)
 
+### Path planning
+A* grid-based pathfinding works well for games in which the characters can move freely along both the x- and y-axes. 
+A typical 2D should do the magic 
+![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/grid.png)
+
+Path finding time complexity comparison .. 
+![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/path_finding_time_complexity.png)
