@@ -31,3 +31,15 @@ while(1)
    Render();
 
 }
+
+* Let's talk about few components in the game engine
+1. state machine [in detail]
+2. combat engine
+3. path finder
+4. animation engine 
+5. network engine 
+
+* How threads are used in Game engine ? [Minimal use of threads]
+
+ 
+
