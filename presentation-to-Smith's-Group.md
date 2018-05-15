@@ -6,6 +6,7 @@ _truly game development is fun_
 _it's in **wandake** where I learnt what start up culture is and what it takes to be an awesome team_
 
 ### How is this Presentation organised ?
+* user engagement and **Game Design**
 * The Main (heart) loop of Game
 * hierarchy of characters (architectural) 
 * how Assets are stored ?
