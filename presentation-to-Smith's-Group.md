@@ -1,4 +1,4 @@
-### **What is Game Engine ?**
+[code](https://github.com/ranjitkumarborra/Never-Ever/tree/master/Pathfinding)### **What is Game Engine ?**
 _the basic software of a computer game or video game._
 
 ### **Why I picked this topic ?**
@@ -70,5 +70,11 @@ A typical 2D should do the magic
 
 ![](https://github.com/ranjitkumarborra/Never-Ever/blob/master/path_finding_time_complexity.png)
 
-Let's have a look at the code ...
+**Let's have a look at the code ...**
+[Code](https://github.com/ranjitkumarborra/Never-Ever/tree/master/Pathfinding)
 
+# Challenges in path finding
+[failed](https://www.youtube.com/watch?v=TYlWFbCknAI)
+
+**Demo**
+[Demo](http://qiao.github.io/PathFinding.js/visual/)
