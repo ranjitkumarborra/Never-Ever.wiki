@@ -103,4 +103,3 @@ typically Each state will have 4 processing fundas
 ** States generalization
 ** Sprite Mirroring 
 
-Queries PLEASE
