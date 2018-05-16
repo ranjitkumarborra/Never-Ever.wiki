@@ -78,3 +78,6 @@ A typical 2D should do the magic
 
 **Demo**
 [Demo](http://qiao.github.io/PathFinding.js/visual/)
+
+### State Machines( The FSM's )
+A Finite State Machine (or FSM for short) is one of those concepts that sounds much scarier than it actually is.  In the simplest form it’s a datatype that can have only one value (state) from a finite selection of values(states). 
